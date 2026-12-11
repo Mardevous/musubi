@@ -14,6 +14,7 @@ dotenv.config();
 const app = express();
 
 const PORT = process.env.PORT || 3000;
+const HOST = process.env.HOST;
 
 // Middlewares
 
@@ -49,7 +50,7 @@ async function startServer() {
 
         await User.init();
 
-        app.listen(PORT, () => {
+        app.listen(PORT, HOST, () => {
             console.log(`Serveur Musubi lancé sur le port ${PORT}`);
         });
 
