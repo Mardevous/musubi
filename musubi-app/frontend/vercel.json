@@ -7,7 +7,7 @@
       "destination": "https://vps124100.serveur-vps.net/api/:path*"
     },
     {
-      "source": "/(login|register|activate-account|forgot-password|reset-password|dashboard|messages|activities|space|profile)/:path*",
+      "source": "/(login|register|activate-account|forgot-password|reset-password|dashboard|calendar|messages|activities|space|profile)/:path*",
       "destination": "/index.html"
     }
   ]

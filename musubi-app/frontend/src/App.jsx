@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Routes, Route, Navigate, Outlet, useLocation } from "react-router-dom";
 import AppLayout from "./components/layout/AppLayout";
 import Dashboard from "./pages/Dashboard";
+import Calendar from "./pages/Calendar";
 import Messages from "./pages/Messages";
 import Activities from "./pages/Activities";
 import SharedSpace from "./pages/SharedSpace";
@@ -68,6 +69,7 @@ export default function App() {
                 <Route element={<AppLayout />}>
                     <Route index element={<Navigate to="/dashboard" replace />} />
                     <Route path="/dashboard" element={<Dashboard />} />
+                    <Route path="/calendar" element={<Calendar />} />
                     <Route path="/messages" element={<Messages />} />
                     <Route path="/activities" element={<Activities />} />
                     <Route path="/space" element={<SharedSpace />} />
