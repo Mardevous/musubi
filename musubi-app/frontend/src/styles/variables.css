@@ -1,0 +1,55 @@
+:root {
+    /* Couleurs de la charte graphique */
+    --color-red: #C51612;
+    --color-blue: #1676A8;
+    --color-orange: #E29B0E;
+    --color-pink: #B80F52;
+    --color-purple: #541342;
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+
+    /* Couleurs complémentaires */
+    --color-cream: #F8F5F0;
+    --color-grey: #E7E1DB;
+    --color-muted: #756B65;
+
+    /* Couleurs fonctionnelles */
+    --color-primary: var(--color-red);
+    --color-primary-hover: #A4110E;
+    --color-background: var(--color-cream);
+    --color-surface: var(--color-white);
+    --color-text: var(--color-black);
+    --color-border: var(--color-grey);
+
+    /* Typographies */
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    /* Espacements */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
+    /* Bordures */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+
+    /* Ombres */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+
+    /* Dimensions */
+    --navbar-height: 72px;
+    --header-height: 64px;
+    --container-width: 1200px;
+}

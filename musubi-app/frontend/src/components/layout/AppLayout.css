@@ -1,0 +1,41 @@
+.app-layout {
+    min-height: 100dvh;
+}
+
+.app-header {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: var(--header-height);
+}
+
+.brand {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: var(--color-primary);
+}
+
+.app-content {
+    padding-top: var(--space-lg);
+
+    padding-bottom: calc(
+        var(--navbar-height)
+        + var(--space-lg)
+        + env(safe-area-inset-bottom)
+    );
+}
+
+@media (min-width: 768px) {
+    .app-content {
+        padding-top: var(--space-xl);
+        padding-bottom: var(--space-xl);
+    }
+}
