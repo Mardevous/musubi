@@ -18,10 +18,11 @@
 
 .auth-brand {
     justify-self: start;
-    color: var(--color-primary);
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 700;
+}
+
+.auth-brand img {
+    width: 68px;
+    height: auto;
 }
 
 .auth-card form,

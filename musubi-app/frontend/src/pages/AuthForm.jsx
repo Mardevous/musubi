@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate, useSearchParams } from "react-router-dom";
+import MusubiLogo from "../components/MusubiLogo";
 import { authRequest } from "./authApi";
 import "./AuthForm.css";
 
@@ -54,7 +55,7 @@ export default function AuthForm({ mode, user, onLogin, onLogout }) {
     return (
         <main className="auth-page">
             <section className="auth-card" aria-labelledby="auth-title">
-                <Link to="/" className="auth-brand">musubi.</Link>
+                <MusubiLogo to="/" className="auth-brand" />
                 <h1 id="auth-title">{title}</h1>
                 {mode === "login" && location.state?.notice && <p role="status">{location.state.notice}</p>}
                 {invalidLink && <p role="alert">Ce lien est incomplet ou invalide.</p>}

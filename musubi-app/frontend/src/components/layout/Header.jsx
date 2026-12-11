@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import MusubiLogo from "../MusubiLogo";
 import Navbar from "./Navbar";
 
 function Header() {
@@ -7,9 +7,7 @@ function Header() {
 
             <div className="header-content container">
 
-                <Link to="/dashboard" className="brand">
-                    musubi.
-                </Link>
+                <MusubiLogo to="/dashboard" className="brand" />
 
                 <Navbar />
 
